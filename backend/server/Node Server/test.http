@@ -1,0 +1,8 @@
+POST http://localhost:3000/createuser
+Content-Type: application/json
+
+{
+    "name":"Suraj",
+    "age":21
+}
+

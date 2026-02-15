@@ -1,0 +1,4 @@
+.claude
+
+# Nested repos that break git add (no commit checked out)
+backend/server/Node Server/demofolder/
